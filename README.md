@@ -6,11 +6,9 @@ Next.js (App Router), TypeScript, Tailwind CSS, and TanStack Query frontend for 
 
 Create `.env.local` from `.env.example`:
 
-```env
-NEXT_PUBLIC_API_URL=https://agent-backend-66db.onrender.com
+
 ```
 
-For a local backend, use `http://127.0.0.1:8000`.
 
 ## Run Locally
 
